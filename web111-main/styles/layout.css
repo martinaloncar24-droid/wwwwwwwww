@@ -1,0 +1,44 @@
+/* GRID LAYOUTI */
+
+/* Menu i kartice */
+.menu-grid,
+.featured-grid,
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Team slike dodatno */
+.team-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ABOUT LAYOUT (tekst + slika) */
+.about-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about-layout div {
+  max-width: 500px;
+}
+
+.about-layout img {
+  max-width: 420px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* NAV alignment */
+.site-header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
